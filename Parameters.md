@@ -3,7 +3,7 @@
 Here is a list of the parameters and missing variables that can be specified in a \*\_PAR.txt file (see paragraph on preferences).
 			
 
-|  |   | |
+|  |   |  |
 |---  | ---  | ---|
 |Altitude  | Altitude  | m|
 |Latitude  | Latitude  | °|
