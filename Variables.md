@@ -1,7 +1,6 @@
-##Variables
 Here is a list of the variables used with the abbreviations, units and variables required for the computation.  
      
-###Inputs:
+##Inputs
 |  |   | |
 |---  | ---  | ---|
 |DateYYYYMMDD  | e.g.  20081231  | |
@@ -28,7 +27,7 @@ Here is a list of the variables used with the abbreviations, units and variables
 |Cc  | Cloud cover fraction  | ratio 
 
 
-###Optional inputs:
+##Optional inputs
 |  |   | ||
 |---  | ---  | ---| ---|
 |SnowCover | Snow cover | 0/1 | (T, XsnowcoverStart, XsnowcoverEnd)
@@ -38,7 +37,7 @@ Here is a list of the variables used with the abbreviations, units and variables
 |PDur | Duration of rainfall in a day | h | (P, Climate)
 
 
-###Calculables: (from inputs or settings)
+##Calculables (from inputs or settings)
 |  |   | ||
 |---  | ---  | ---| ---|
 |Tdew | Dewpoint temperature | °C | (T, H)
