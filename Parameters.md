@@ -4,13 +4,13 @@ Here is a list of the parameters and missing variables that can be specified in 
 			
 
 |  |   |  |
-|---  | ---  | ---|
+| ---  | ---  | --- |
 |Altitude  | Altitude  | m|
 |Latitude  | Latitude  | °|
 |Krs  | Krs  | --|
 |Albedo  | Albedo  | --|
 |RainyDayThreshold  | Threshold for rainy day  | mm|
-|KBDIstart  | KBDIstart  | |
+|KBDIstart  | KBDIstart  | --|
 |FFMCstart  | MFFMCstart  | --|
 |DMCstart  | DMCstart  | --|
 |DCstart  | DCstart  | --|
