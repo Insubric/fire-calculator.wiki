@@ -1,7 +1,7 @@
 Here is a list of the variables used with the abbreviations, units and variables required for the computation.  
      
-##Inputs
-|  |   | |
+###Inputs
+| Abbreviation | Variable | Unit |
 |---  | ---  | ---|
 |DateYYYYMMDD  | e.g.  20081231  | |
 |T  | Temperature average  | °C
@@ -27,8 +27,8 @@ Here is a list of the variables used with the abbreviations, units and variables
 |Cc  | Cloud cover fraction  | ratio 
 
 
-##Optional inputs
-|  |   | ||
+###Optional inputs
+| Abbreviation | Variable  | Unit | Required Inputs |
 |---  | ---  | ---| ---|
 |SnowCover | Snow cover | 0/1 | (T, XsnowcoverStart, XsnowcoverEnd)
 |BirchLeaves | Phenological phase first birch leaves | 0/1 | (T, XbirchLeaves)
@@ -37,8 +37,8 @@ Here is a list of the variables used with the abbreviations, units and variables
 |PDur | Duration of rainfall in a day | h | (P, Climate)
 
 
-##Calculables (from inputs or settings)
-|  |   | ||
+###Calculables (from inputs or settings)
+| Abbreviation | Variable  | Unit | Required inputs |
 |---  | ---  | ---| ---|
 |Tdew | Dewpoint temperature | °C | (T, H)
 |Tdew12 | Dewpoint temperature at 12:00 | °C | (T12, H12)
