@@ -1,4 +1,4 @@
-* [[fire calculator]]
+* [[Home]]
   * [[Input Output]]
   * [[Variables]]
   * [[Parameters]]
