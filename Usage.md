@@ -1,4 +1,4 @@
-#Inputs
+#Usage
 ##Input file
 The program can read \*.csv files (comma separated values), with headers with a specific name (columns with other names will not be considered). The case (upper/lower) is not relevant. For a list of the abbreviations used see the Variable section. The values are checked for missing values and range validity. The values of the input variables wich are out of range are replaced with a missing value (not in the original file, only to perform the calculations).  
 
@@ -16,8 +16,7 @@ Climate 3
 ```
 
 
-#Output files
-
+##Output files
 The program generates two files, one containing the results (xxx\_RESULTS.csv) and one reporting the log (xxx\_LOG.txt), which are stored in the same directory as the input file (xxx.csv). For each calculated variable, a log is given with the calclulation details:
 -   start: initial value
 -   (required variables)->(used variables)
