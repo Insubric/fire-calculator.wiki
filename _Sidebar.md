@@ -1,4 +1,5 @@
 * [[Home]]
-  * [[Input Output]]
-  * [[Variables]]
-  * [[Parameters]]
+  * [[Usage]]
+    * [[Input / Output]]
+    * [[Variables]]
+    * [[Parameters]]
