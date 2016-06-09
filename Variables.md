@@ -4,6 +4,7 @@ Here is a list of the variables used with the abbreviations, units and variables
 | Abbreviation | Variable | Unit |
 |---  | ---  | ---|
 |DateYYYYMMDD  | e.g.  20081231  | |
+|DateYYYYMMDDHHMI  | e.g.  200812311200  | |
 |T  | Temperature average  | °C
 |T12  | Temperature at 12:00  | °C
 |T13  | Temperature at 13:00  | °C
