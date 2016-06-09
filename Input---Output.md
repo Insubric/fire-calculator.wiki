@@ -20,8 +20,8 @@ Climate 3
 The program generates two files, one containing the results (xxx\_RESULTS.csv) and one reporting the log (xxx\_LOG.txt), which are stored in the same directory as the input file (xxx.csv). 
 ##_RESULTS.csv
 Is a \*.csv file with the same format of the input file, but includes the columns of the new calculated variables.
-##_LOG.txt
-For each calculated variable, the calclulation details are specified:
+##_LOG.txt  or _LOG.json
+For each calculated variable, the calculation details are specified:
 -   start: initial value
 -   (required variables)->(used variables)
 -   [parameters used]
